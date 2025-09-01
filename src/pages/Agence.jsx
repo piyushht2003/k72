@@ -51,6 +51,10 @@ const Agence = () => {
         }
       } 
     })
+
+    if(window.innerWidth > 1024){
+      
+    }
   })
   
   return (
